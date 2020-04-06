@@ -40,6 +40,7 @@ If successful, the response body contains data with the following structure:
     "accessedTimestamp": string,
     "csr": string,
     "status": string,
+    "statusMessage": string,
     "cert": string
 }
 ```
