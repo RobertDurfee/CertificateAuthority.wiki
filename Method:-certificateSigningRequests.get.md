@@ -47,7 +47,7 @@ If successful, the response body contains data with the following structure:
 | `csr` | `string` <br><br> The original provided OpenSSL CSR. |
 | `status` | `'pending'\|'verified'\|'failed'` <br><br> The status of the certificate signing request. |
 | `statusMessage` | `string` <br><br> Detailed information about the status of the certificate signing request. |
-| `cert` | `string` <br><br> The resulting, signed certificate. |
+| `cert` | `string` <br><br> The resulting signed certificate. |
 
 ## `curl` Example
 
