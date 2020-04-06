@@ -27,7 +27,7 @@ A certificate signing request includes OpenSSL CSR. It also includes additional 
 | `csr` | `string` <br><br> The original provided OpenSSL CSR. |
 | `status` | `'pending'\|'verified'\|'failed'` <br><br> The status of the certificate signing request. |
 | `statusMessage` | `string` <br><br> Detailed information about the status of the certificate signing request. |
-| `cert` | `string` <br><br> The resulting, signed certificate. |
+| `cert` | `string` <br><br> The resulting signed certificate. |
 
 | Methods |   |
 |:--|---|
