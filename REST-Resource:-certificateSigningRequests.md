@@ -10,7 +10,6 @@ A certificate signing request includes OpenSSL CSR. It also includes additional 
     "createdTimestamp": string,
     "modifiedTimestamp": string,
     "accessedTimestamp": string,
-    "ca": string,
     "csr": string,
     "status": string,
     "cert": string
@@ -23,7 +22,6 @@ A certificate signing request includes OpenSSL CSR. It also includes additional 
 | `createdTimestamp` | `string` <br><br> The time when the certificate signing request was first created. |
 | `modifiedTimestamp` | `string` <br><br> The time when the certificate signing request was last modified. |
 | `accessedTimestamp` | `string` <br><br> The time when the certificate signing request was last accessed. |
-| `ca` | `string` <br><br> The full certificate authority chain. |
 | `csr` | `string` <br><br> The original provided OpenSSL CSR. |
 | `status` | `'pending'\|'verified'\|'failed'` <br><br> The status of the certificate signing request. |
 | `statusMessage` | `string` <br><br> Detailed information about the status of the certificate signing request. |
