@@ -16,6 +16,6 @@ https://ca.durfee.io
 
 | Methods |   |
 |:--|---|
-| [`get`](./Method:-certificateSigningRequests.get) | `GET /certificateSigningRequests/{resourceId}` <br><br> Gets a certificate signing request. |
+| [`get`](./Method:-certificateSigningRequests.get) | `GET /certificateSigningRequests/{resourceId}` <br><br> Returns the specified certificate signing request. |
 | [`insert`](./Method:-certificateSigningRequests.insert) | `POST /certificateSigningRequests` <br><br> Creates a certificate signing request using the data included in the request. |
-| [`verify`](./Method:-certificateSigningRequests.verify) | `POST /certificateSigningRequests/{resourceId}/verify` <br><br> Verify email address to complete the certificate signing request. |
+| [`verify`](./Method:-certificateSigningRequests.verify) | `POST /certificateSigningRequests/{resourceId}/verify` <br><br> Verifies the specified certificate signing request. |
