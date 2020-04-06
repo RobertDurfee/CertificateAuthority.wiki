@@ -12,6 +12,7 @@ A certificate signing request includes OpenSSL CSR. It also includes additional 
     "accessedTimestamp": string,
     "csr": string,
     "status": string,
+    "statusMessage": string,
     "cert": string
 }
 ```
