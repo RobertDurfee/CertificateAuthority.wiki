@@ -30,6 +30,5 @@ A certificate signing request includes OpenSSL CSR. It also includes additional 
 
 | Methods |   |
 |:--|---|
-| [`get`](./Method:-certificateSigningRequests.get) | Returns the specified certificate signing request. |
 | [`insert`](./Method:-certificateSigningRequests.insert) | Creates a certificate signing request using the data included in the request. |
 | [`verify`](./Method:-certificateSigningRequests.verify) | Verifies the specified certificate signing request. |
