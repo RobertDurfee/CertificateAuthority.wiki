@@ -62,6 +62,7 @@ If successful, the response body contains data with the following structure:
 
 ```
 curl \
+    --cacert ca.cert.pem \
     -X POST \
     "https://ca.durfee.io/certificateSigningRequests/5e7be4d894ab3d01651df603/verify" \
     -H "Content-Type: application/json" \
