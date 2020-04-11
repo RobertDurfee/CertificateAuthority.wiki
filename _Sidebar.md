@@ -5,3 +5,6 @@
     - [Overview](./REST-Resource:-certificateSigningRequests)
     - [`insert`](./Method:-certificateSigningRequests.insert)
     - [`verify`](./Method:-certificateSigningRequests.verify)
+
+**Certificate Authority CLI**
+- [Overview](./ca)
