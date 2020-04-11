@@ -32,3 +32,5 @@ curl \
 ```
 
 If you supplied the correct verification code, the signed certificate will be included in the response.
+
+_(If you don't want to do this yourself, check out the interactive [command-line interface](./ca).)_
