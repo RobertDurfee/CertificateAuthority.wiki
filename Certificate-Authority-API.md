@@ -2,7 +2,7 @@ REST API for certificate authority operations.
 
 ## Service: `ca.durfee.io`
 
-The Certificate Authority API is provided by this service. It is recommended to use the provided [command-line interface](./Certificate-Authority-CLI). If your application needs to call this service using your own libraries, you should use the following information when making the API requests.
+The Certificate Authority API is provided by this service. It is recommended to use the provided [command-line interface](./ca). If your application needs to call this service using your own libraries, you should use the following information when making the API requests.
 
 ### Service Endpoint
 
