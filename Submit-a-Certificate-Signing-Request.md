@@ -14,6 +14,7 @@ Submit the certificate signing request using the [`certificateSigningRequests.in
 
 ```
 curl \
+    --cacert ca.cert.pem \
     -X POST \
     "https://ca.durfee.io/certificateSigningRequests" \
     -H "Content-Type: application/json" \
@@ -24,6 +25,7 @@ Record the returned certificate signing request ID. Check your email address for
 
 ```
 curl \
+    --cacert ca.cert.pem \
     -X POST \
     "https://ca.durfee.io/certificateSigningRequests/<ID>/verify" \
     -d "{ \"verificationCode\": \"<VERIFICATION_CODE>\" }"
