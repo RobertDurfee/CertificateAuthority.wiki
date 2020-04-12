@@ -2,6 +2,8 @@
 
 `ca` - Command-line interface for certificate authority operations
 
+_(The `ca` CLI code can be found [here](../blob/master/cli/main.js).)_
+
 ## Synopsis
 
 [`ca`](#name)
