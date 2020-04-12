@@ -1,3 +1,5 @@
+_(The REST `certificateSigningRequests` resource code can be found [here](../blob/master/api/main.js#L94).)_
+
 ## Resource: `certificateSigningRequests`
 
 Represents a certificate signing request.
