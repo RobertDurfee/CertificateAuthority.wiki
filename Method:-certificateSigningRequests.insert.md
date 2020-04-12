@@ -1,5 +1,7 @@
 Creates a certificate signing request using the data included in the request.
 
+_(The REST API endpoint handler code can be found [here](../blob/master/api/main.js#L94).)_
+
 ## HTTP Request
 
 ```
