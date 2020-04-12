@@ -1,5 +1,7 @@
 Verifies the specified certificate signing request.
 
+_(The REST API endpoint handler code can be found [here](../blob/master/api/main.js#L204).)_
+
 ## HTTP Request
 
 ```
