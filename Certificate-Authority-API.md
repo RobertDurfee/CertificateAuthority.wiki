@@ -1,5 +1,7 @@
 REST API for certificate authority operations.
 
+_(The REST API code can be found [here](../blob/master/api/main.js).)_
+
 ## Service: `ca.durfee.io`
 
 The Certificate Authority API is provided by this service. It is recommended to use the provided [command-line interface](./ca). If your application needs to call this service using your own libraries, you should use the following information when making the API requests.
